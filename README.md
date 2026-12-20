@@ -25,14 +25,14 @@
     <picture>
       <source
         media="(prefers-color-scheme: dark)"
-        srcset="https://github-readme-activity-graphkayan.vercel.app/graph?username=lumirlumir&theme=react-dark&bg_color=151B23&point=FFFFFF&hide_border=true&line=D6BBF2&color=D6BBF2&radius=10&height=400"
+        srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=lumirlumir&theme=react-dark&bg_color=151B23&point=FFFFFF&hide_border=true&line=D6BBF2&color=D6BBF2&radius=10&height=400"
       />
       <source
         media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-        srcset="https://github-readme-activity-graphkayan.vercel.app/graph?username=lumirlumir&theme=minimal&bg_color=FAF7FC&point=3D3347&hide_border=true&line=9B72C4&color=7F4EAC&radius=10&height=400"
+        srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=lumirlumir&theme=minimal&bg_color=FAF7FC&point=3D3347&hide_border=true&line=9B72C4&color=7F4EAC&radius=10&height=400"
       />
       <img
-        src="https://github-readme-activity-graphkayan.vercel.app/graph?username=lumirlumir&theme=minimal&bg_color=FAF7FC&point=3D3347&hide_border=true&line=9B72C4&color=7F4EAC&radius=10&height=400"
+        src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=lumirlumir&theme=minimal&bg_color=FAF7FC&point=3D3347&hide_border=true&line=9B72C4&color=7F4EAC&radius=10&height=400"
         height="276.5vh"
         alt="lumir's contribution graph"
       />
